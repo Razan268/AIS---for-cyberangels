@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AIS Interactive Demo (Standalone)</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js"></script>
+  </head>
+  <body>
+    <div id="app" class="container">
+      <header class="header">
+        <div class="brand">❤️ AIS Interactive Demo</div>
+        <div id="status" class="status">Automated AI Definse system</div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1>Behavioral AI — Live Demo</h1>
+          <p class="lead">
+            Detects cracking, SQLi, XSS, session hijacks, and JA3/tunneling
+            anomalies. Click the buttons to simulate attacks and hear the
+            narrated explanation.
+          </p>
+
+          <div class="controls">
+            <button id="btn-run" class="btn primary">Begin Analysis</button>
+            <button id="btn-reset" class="btn" disabled>Restart Demo</button>
+            <button id="btn-crack" class="btn danger">Simulate Cracking</button>
+            <button id="btn-sqli" class="btn warn">Inject SQLi</button>
+            <button id="btn-xss" class="btn amber">Inject XSS</button>
+            <button id="btn-hijack" class="btn purple">Simulate Hijack</button>
+          </div>
+        </section>
+
+        <section class="panels">
+          <div class="panel">
+            <h3>Event Timeline</h3>
+            <ul id="timeline" class="list"></ul>
+          </div>
+
+          <div class="panel">
+            <h3>Security Alerts</h3>
+            <ul id="alerts" class="list"></ul>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <small> Made by CyberAngels--2025 </small>
+      </footer>
+    </div>
+
+    <!-- main script (standalone, non-module) -->
+    <script src="app.js"></script>
+  </body>
+</html>
